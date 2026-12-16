@@ -22,6 +22,7 @@
          as it looks at the END of that workbook module. -->
     <modules>
         <module>module-1-a-spring-boot-app</module>
+        <module>module-2-changing-the-app</module>
     </modules>
 
     <properties>
