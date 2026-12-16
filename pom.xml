@@ -23,6 +23,7 @@
     <modules>
         <module>module-1-a-spring-boot-app</module>
         <module>module-2-changing-the-app</module>
+        <module>module-3-extending-the-app</module>
     </modules>
 
     <properties>
