@@ -30,6 +30,9 @@
     <properties>
         <java.version>17</java.version>
         <springdoc.version>2.6.0</springdoc.version>
+        <!-- Spring Boot 3.4.3 ships Byte Buddy 1.15.11, which only supports up to Java 24.
+             Mockito uses Byte Buddy, so on a newer JDK every mock fails. -->
+        <byte-buddy.version>1.18.17</byte-buddy.version>
     </properties>
 
     <dependencyManagement>
