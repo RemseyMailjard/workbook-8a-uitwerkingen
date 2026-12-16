@@ -21,6 +21,7 @@
     <!-- One module per workbook module. Every module is the Internship Manager app
          as it looks at the END of that workbook module. -->
     <modules>
+        <module>module-1-a-spring-boot-app</module>
     </modules>
 
     <properties>

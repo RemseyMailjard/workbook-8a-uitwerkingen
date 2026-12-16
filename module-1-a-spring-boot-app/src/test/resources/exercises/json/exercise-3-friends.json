@@ -1,0 +1,23 @@
+[
+  {
+    "firstName": "Sam",
+    "age": 31,
+    "city": "Utrecht",
+    "favoriteMovies": ["Inception", "The Matrix"],
+    "pet": { "name": "Bobby", "animal": "dog", "age": 4 }
+  },
+  {
+    "firstName": "Noor",
+    "age": 27,
+    "city": "Rotterdam",
+    "favoriteMovies": ["Up", "Coco"],
+    "pet": { "name": "Mochi", "animal": "cat", "age": 2 }
+  },
+  {
+    "firstName": "Daan",
+    "age": 35,
+    "city": "Amsterdam",
+    "favoriteMovies": ["Interstellar", "Dune"],
+    "pet": { "name": "Speedy", "animal": "hamster", "age": 1 }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "firstName": "Sam",
+  "age": 31,
+  "city": "Utrecht",
+  "likesCoffee": true,
+  "favoriteMovies": ["Inception", "The Matrix", "Spirited Away"],
+  "pet": {
+    "name": "Bobby",
+    "animal": "dog",
+    "age": 4,
+    "vaccinated": true
+  }
+}
